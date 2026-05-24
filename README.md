@@ -10,4 +10,3 @@ This is a simple Hangman Game developed using Python.
 
 ## Developed For
 CodeAlpha Internship
-# codealpha_tasks
